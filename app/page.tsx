@@ -164,7 +164,7 @@ export default function LandingPage() {
               Alcance
             </a>
             <a
-              href="https://gestion.nautom.com"
+              href="https://app.gestion.nautom.com"
               className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold text-white transition-all hover:opacity-90"
               style={{ backgroundColor: NAVY }}
             >
@@ -286,7 +286,7 @@ export default function LandingPage() {
                 <div className="h-3 w-3 rounded-full bg-[#e5e7eb]" />
               </div>
               <div className="ml-3 flex h-7 flex-1 items-center rounded-md bg-white px-3 text-xs text-[#9ca3af] border border-[#e5e7eb]">
-                gestion.nautom.com
+                app.gestion.nautom.com
               </div>
             </div>
 
