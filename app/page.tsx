@@ -1023,7 +1023,7 @@ export default function LandingPage() {
               <img
                 src="/quanta-wordmark.svg"
                 alt="Quanta"
-                className="h-4 w-auto opacity-60"
+                className="h-5 w-auto opacity-60"
               />
             </div>
             <div className="text-sm text-[#9ca3af]">
