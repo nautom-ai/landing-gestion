@@ -18,7 +18,11 @@ export const metadata: Metadata = {
   description:
     "Plataforma de gestión financiera integral para PyMEs argentinas con contabilidad de partida doble, flujo de fondos, conciliación bancaria y reportes ejecutivos.",
   icons: {
-    icon: "/favicon.svg",
+    icon: [
+      { url: "/favicon.svg", sizes: "32x32", type: "image/svg+xml" },
+      { url: "/favicon-512.svg", sizes: "512x512", type: "image/svg+xml" },
+    ],
+    apple: "/favicon-512.svg",
   },
   openGraph: {
     title: "Gestión Financiera — Nautom × Quanta",
@@ -27,6 +31,21 @@ export const metadata: Metadata = {
     url: "https://gestion.nautom.com",
     siteName: "Nautom Gestión",
     type: "website",
+    images: [
+      {
+        url: "/api/og",
+        width: 1200,
+        height: 630,
+        alt: "Gestión Financiera — Nautom × Quanta",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gestión Financiera — Nautom × Quanta",
+    description:
+      "Plataforma de gestión financiera integral para PyMEs argentinas.",
+    images: ["/api/og"],
   },
 };
 
